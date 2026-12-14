@@ -1,0 +1,28 @@
+AI Golf Coach Fast Streamlit Cloud Edition
+
+Primary entry point:
+- streamlit_app.py
+
+Browser AI component:
+- web/pose_studio.html
+
+Project documentation:
+- README.md
+- DEPLOYMENT.md
+- MODEL_CARD.md
+- PRIVACY.md
+- AUTHORS.md
+- CITATION.cff
+- LICENSE
+
+Original prototype notebook:
+- notebooks/Isaiah_Goh_AI_Golf_Coach_Colab.ipynb
+
+Validation:
+- tests/test_repo.py
+- .github/workflows/smoke-test.yml
+
+Intentionally absent:
+- requirements.txt
+- packages.txt
+- .python-version
