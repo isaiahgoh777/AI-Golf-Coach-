@@ -1,4 +1,4 @@
-# AI-Based Golf Coach — Fast Streamlit Cloud Edition
+# AI-Based Golf Coach: Fast Streamlit Cloud Edition
 
 **Author:** Isaiah Goh  
 **Mentor:** Dr. Qingyang Xiao
